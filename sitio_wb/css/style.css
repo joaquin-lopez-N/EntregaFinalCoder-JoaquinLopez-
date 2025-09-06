@@ -1,0 +1,89 @@
+/* Fondo general y tipografía */
+body {
+    background-color: #e8f5e9; 
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    color: #2e7d32; 
+    
+    
+      
+      font-weight: 400;
+      
+      
+    
+  }
+  
+  /* Encabezado */
+  header {
+    background-color: #66bb6a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin: -15px;
+  }
+  
+  /* Menú de navegación */
+  nav {
+    background-color: #81c784;
+    text-align: center;
+    padding: 10px;
+   font-family: 'Times New Roman', Times, serif;
+  }
+  
+  nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  nav li {
+    display: inline;
+    margin: 0 15px;
+  }
+  
+  /*Cambiar color de los links y quitar subrayado */
+  nav a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  /* Encabezados */
+  h1 {
+    font-size: 36px;
+  }
+  
+  h2 {
+    font-size: 28px;
+    color: #388e3c;
+  }
+
+/* imagenes de mrd*/
+ .galeria1  {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  margin-top: 150px;
+  justify-content: space-around;
+  height: 1000px;
+ }
+ .container-sm {
+ display: flex;
+ justify-content: center;
+  flex-wrap: nowrap;
+  width: 40px; 
+  height: 40px;
+  
+} 
+  
+  
+  
+  /* Footer */
+  footer {
+    background-color: #66bb6a;
+    color: white;
+    text-align: center;
+    padding: 10px;
+   
+    margin-top: 150px;
+    max-width: 100%;
+  }
+  
